@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+
+PROJECT_ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+export PATH="$PROJECT_ROOT/.local/node/bin:$PATH"
+
+echo "Using Node $(node --version) from $PROJECT_ROOT/.local/node/bin"

@@ -23,6 +23,7 @@ npm-debug.log
 yarn-error.log
 /auth.json
 /_internal
+/.local
 /.fleet
 /.idea
 /.nova
