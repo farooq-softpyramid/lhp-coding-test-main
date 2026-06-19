@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Gallery opening</title>
+  <desc id="desc">An exhibition gallery with framed artwork.</desc>
+  <rect width="1200" height="720" fill="#fafaf9"/>
+  <rect x="120" y="105" width="250" height="330" rx="10" fill="#e7e5e4"/>
+  <rect x="475" y="105" width="250" height="330" rx="10" fill="#e7e5e4"/>
+  <rect x="830" y="105" width="250" height="330" rx="10" fill="#e7e5e4"/>
+  <rect x="155" y="145" width="180" height="250" fill="#0ea5e9"/>
+  <circle cx="245" cy="270" r="68" fill="#f97316"/>
+  <rect x="510" y="145" width="180" height="250" fill="#18181b"/>
+  <path d="M535 360 600 190l65 170z" fill="#a7f3d0"/>
+  <rect x="865" y="145" width="180" height="250" fill="#fef3c7"/>
+  <path d="M885 370c45-150 102-150 150 0" fill="none" stroke="#be123c" stroke-width="22"/>
+  <rect y="540" width="1200" height="180" fill="#d6d3d1"/>
+</svg>

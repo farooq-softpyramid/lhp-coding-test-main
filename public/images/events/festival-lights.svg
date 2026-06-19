@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Festival lights</title>
+  <desc id="desc">Outdoor festival tents under warm hanging lights.</desc>
+  <rect width="1200" height="720" fill="#16302b"/>
+  <rect y="438" width="1200" height="282" fill="#244136"/>
+  <path d="M0 190c182 80 347 78 508 0s316-77 482 0c79 37 150 45 210 24" fill="none" stroke="#fde68a" stroke-width="8"/>
+  <g fill="#facc15">
+    <circle cx="118" cy="224" r="17"/>
+    <circle cx="276" cy="246" r="17"/>
+    <circle cx="443" cy="214" r="17"/>
+    <circle cx="614" cy="172" r="17"/>
+    <circle cx="784" cy="177" r="17"/>
+    <circle cx="952" cy="222" r="17"/>
+    <circle cx="1100" cy="234" r="17"/>
+  </g>
+  <path d="M154 505 300 318l146 187z" fill="#ef4444"/>
+  <path d="M444 505 606 288l162 217z" fill="#38bdf8"/>
+  <path d="M754 505 900 326l146 179z" fill="#f59e0b"/>
+  <rect x="170" y="505" width="860" height="46" fill="#e2e8f0"/>
+  <path d="M145 551h910v74H145z" fill="#0f172a" opacity=".5"/>
+</svg>

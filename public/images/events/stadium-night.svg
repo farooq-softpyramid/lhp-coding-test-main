@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Stadium night</title>
+  <desc id="desc">A lit stadium field at night.</desc>
+  <rect width="1200" height="720" fill="#111827"/>
+  <circle cx="200" cy="120" r="42" fill="#f8fafc"/>
+  <circle cx="600" cy="90" r="42" fill="#f8fafc"/>
+  <circle cx="1000" cy="120" r="42" fill="#f8fafc"/>
+  <path d="M120 460c165-115 795-115 960 0v150H120z" fill="#15803d"/>
+  <path d="M205 473c130-76 660-76 790 0" fill="none" stroke="#bbf7d0" stroke-width="12"/>
+  <rect x="390" y="502" width="420" height="92" rx="46" fill="none" stroke="#f8fafc" stroke-width="10"/>
+  <path d="M600 502v92" stroke="#f8fafc" stroke-width="10"/>
+  <path d="M90 375c190-110 830-110 1020 0" fill="none" stroke="#64748b" stroke-width="60"/>
+</svg>
