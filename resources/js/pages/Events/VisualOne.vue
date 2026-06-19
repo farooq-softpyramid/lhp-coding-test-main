@@ -35,10 +35,21 @@ function csrfToken() {
 function params(nextPage = 1) {
     const search = new URLSearchParams({ page: String(nextPage) });
 
-    if (filters.from) search.set('from', filters.from);
-    if (filters.to) search.set('to', filters.to);
-    if (filters.location) search.set('location', filters.location);
-    if (filters.type) search.set('type', filters.type);
+    if (filters.from) {
+        search.set('from', filters.from);
+    }
+
+    if (filters.to) {
+        search.set('to', filters.to);
+    }
+
+    if (filters.location) {
+        search.set('location', filters.location);
+    }
+
+    if (filters.type) {
+        search.set('type', filters.type);
+    }
 
     return search;
 }
