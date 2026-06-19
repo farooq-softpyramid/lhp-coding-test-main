@@ -69,4 +69,29 @@ class EventLocationResolver
             ->values()
             ->all();
     }
+
+    /**
+     * @return array{min_lat: float, max_lat: float, min_lng: float, max_lng: float}|null
+     */
+    public function boundsForCity(?string $city, float $radius = 1.25): ?array
+    {
+        if ($city === null || $city === '') {
+            return null;
+        }
+
+        $match = collect(self::CITIES)->first(
+            fn (array $candidate) => strcasecmp($candidate['name'], $city) === 0,
+        );
+
+        if (! $match) {
+            return null;
+        }
+
+        return [
+            'min_lat' => $match['lat'] - $radius,
+            'max_lat' => $match['lat'] + $radius,
+            'min_lng' => $match['lng'] - $radius,
+            'max_lng' => $match['lng'] + $radius,
+        ];
+    }
 }
