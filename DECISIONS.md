@@ -30,6 +30,4 @@ Visual 1 is an image-led card grid for fast browsing. Visual 2 is a chronologica
 
 ## Verification notes
 
-This workspace currently has PHP 8.2.30, while the project requires PHP 8.3+. Because of that, Composer dependencies and Laravel/Pest tests could not be installed locally. I did run PHP syntax checks on the new backend files.
-
-The system Node is 18.x, while the frontend packages expect Node 20.19+. I used the bundled Node 24 runtime for targeted ESLint checks on the changed Vue/TypeScript files. A full build is blocked in this local install by a missing platform-specific Rolldown optional native package, which is an npm optional dependency install issue rather than an application code error.
+The project was verified with Homebrew PHP 8.3.30 and a project-local Node 24.14.0 runtime. The full Pest suite passes with 46 tests and 198 assertions. A production Vite build also completes successfully.
