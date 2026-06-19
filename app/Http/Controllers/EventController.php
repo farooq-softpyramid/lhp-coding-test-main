@@ -60,7 +60,10 @@ class EventController extends Controller
 
     public function show(Event $event): Response
     {
-        $event->load('user')->loadCount('attendees');
+        $event->load([
+            'user',
+            'attendees' => fn ($query) => $query->latest()->limit(20),
+        ])->loadCount('attendees');
 
         return Inertia::render('Events/Show', [
             'event' => $event,
